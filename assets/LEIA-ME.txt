@@ -1,0 +1,12 @@
+IMAGENS DO PRIMEIRO CASO
+========================
+
+Atualização 2: iniciais-corrompida.png
+Atualização 3: iniciais-laboratorio.png
+
+Tamanho recomendado: 1200 x 675 pixels (proporção 16:9).
+
+Não publique iniciais-laboratorio.png antes da terceira atualização
+se quiser impedir que a imagem completa seja encontrada antecipadamente.
+
+Os números da Pokédex estão em ../case-data.js e ainda precisam ser confirmados.

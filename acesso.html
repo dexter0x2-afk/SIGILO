@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2824">
+  <title>SIGILO — Acesso restrito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="government-bar"><div class="government-id"><a class="crest" href="index.html" aria-label="Página inicial do SIGILO"><img src="assets/selo-sigilo.png" alt="Flor de ipê, símbolo do Reino do Manso"></a><div><p class="eyebrow">REINO DO MANSO</p><p class="department">Secretaria Real de Pesquisa e Biodiversidade</p></div></div><div class="system-state"><span class="state-light warning-light"></span>CONTROLE DE ACESSO</div></header>
+  <nav class="portal-nav" aria-label="Navegação do SIGILO"><a href="index.html">Início</a><a href="especies.html">Índice biológico</a><a href="ocorrencias.html">Ocorrências</a><span aria-current="page">Acesso restrito</span></nav>
+  <main class="access-main">
+    <section class="access-panel">
+      <div class="access-seal"><img src="assets/selo-sigilo.png" alt="Selo institucional"></div>
+      <p class="section-code">AUTENTICAÇÃO DE PROCESSO</p>
+      <h1>JBT-INI</h1>
+      <p>Este processo exige a credencial de recuperação associada aos registros biológicos.</p>
+      <form id="access-form" autocomplete="off">
+        <label for="access-password">Credencial</label>
+        <div class="password-line"><input id="access-password" name="access-password" type="text" placeholder="INSIRA A CREDENCIAL" spellcheck="false" autofocus><button class="primary-button" type="submit">Autenticar</button></div>
+        <p class="form-message" id="access-message" role="status" aria-live="polite"></p>
+      </form>
+      <details class="access-hint"><summary>Solicitar diagnóstico de recuperação</summary><p>A credencial não está armazenada nesta página. Verifique as inconsistências de capitalização no índice biológico e leia os registros na ordem regional.</p></details>
+    </section>
+  </main>
+  <footer><span>SIGILO · CONTROLE DE ACESSO</span><span>TENTATIVAS INVÁLIDAS SERÃO IGNORADAS COM SEVERIDADE</span></footer>
+  <script src="access.js"></script>
+</body>
+</html>
