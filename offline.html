@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2824">
+  <title>SIGILO — Subsistema indisponível</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="offline-page">
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="government-bar"><div class="government-id"><a class="crest" href="index.html" aria-label="Página inicial do SIGILO"><img src="assets/selo-sigilo.png" alt="Flor de ipê, símbolo do Reino do Manso"></a><div><p class="eyebrow">REINO DO MANSO</p><p class="department">Secretaria Real de Pesquisa e Biodiversidade</p></div></div><div class="system-state"><span class="state-light warning-light"></span>SUBSISTEMA · OFFLINE</div></header>
+  <nav class="portal-nav" aria-label="Navegação do SIGILO"><a href="index.html">Início</a><a href="especies.html">Índice biológico</a><a href="ocorrencias.html">Ocorrências</a><a href="acesso.html">Acesso restrito</a><span aria-current="page">Sistema offline</span></nav>
+  <main class="offline-main">
+    <section class="offline-panel">
+      <div class="offline-symbol" aria-hidden="true">×</div>
+      <p class="section-code" id="offline-code">SYS/??</p>
+      <h1 id="offline-title">Subsistema indisponível</h1>
+      <p id="offline-copy">O nó solicitado não respondeu à requisição.</p>
+      <div class="offline-dump"><span>ERRO SIG-503</span><code>handshake ........ [FALHOU]<br>origem ........... 10.██.0.7<br>última resposta .. [DADO CORROMPIDO]<br>fila ............. ▒▒▒▒▒▒▒▒▒▒</code></div>
+      <div class="offline-actions"><button class="primary-button" id="retry-button" type="button">Tentar restabelecer</button><a href="index.html">Retornar ao terminal</a></div>
+      <p class="retry-output" id="retry-output" role="status" aria-live="polite">Nenhuma nova tentativa registrada.</p>
+    </section>
+  </main>
+  <footer><span>SIGILO · NÓ REGIONAL</span><span>CONEXÃO NÃO ESTABELECIDA</span></footer>
+  <script src="system-glitch.js"></script><script src="offline.js"></script>
+</body>
+</html>

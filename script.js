@@ -28,16 +28,6 @@ function showSpecimen(index) {
   $('#monitor-note').textContent = observation.nota;
 }
 
-function scheduleSignalFailure() {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const delay = 6500 + Math.random() * 7500;
-  window.setTimeout(() => {
-    document.body.classList.add('signal-glitch');
-    window.setTimeout(() => document.body.classList.remove('signal-glitch'), 260);
-    scheduleSignalFailure();
-  }, delay);
-}
-
 function revealPhoto(isFinal = false) {
   $('#photo-lock').hidden = true;
   $('#photo-content').hidden = false;
@@ -124,4 +114,3 @@ $('#dex-b').textContent = `REGISTRO ${config.numerosPokedex[1]}`;
 $('#dex-c').textContent = `REGISTRO ${config.numerosPokedex[2]}`;
 showSpecimen(0);
 configurePhase();
-scheduleSignalFailure();

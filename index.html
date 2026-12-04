@@ -23,7 +23,7 @@
     <section class="portal-hero">
       <p class="terminal-path">/sigilo/início</p>
       <div class="hero-grid">
-        <div><h1>Terminal de pesquisa</h1><p class="subtitle">Consulta interna de registros biológicos, ocorrências de campo e processos de homologação do Reino do Manso.</p></div>
+        <div><h1>Terminal de pesquisa</h1><p class="subtitle">Consulta interna de registros biológicos, ocorrências de campo e processos de homologação do Reino do Manso.</p><p class="signal-loss">PACOTES PERDIDOS · NÓ REGIONAL RESPONDENDO COM ATRASO</p></div>
         <div class="official-mark"><img src="assets/selo-sigilo.png" alt="Selo institucional com a flor de ipê"><span>TERMINAL AUTORIZADO</span><strong>SRPB · UNIDADE REGIONAL</strong></div>
       </div>
     </section>
@@ -34,10 +34,29 @@
       <span class="integrity">REDE 63%</span>
     </section>
 
+    <section class="system-definition" aria-labelledby="sigilo-definition">
+      <div class="definition-code"><span>IDENTIFICAÇÃO INSTITUCIONAL</span><code>SRPB/SIG-01</code></div>
+      <div class="definition-copy">
+        <p class="section-code">SIGILO</p>
+        <h2 id="sigilo-definition"><b>S</b>istema <b>I</b>nterno de <b>G</b>estão de <b>I</b>nformações, <b>L</b>audos e <b>O</b>corrências</h2>
+        <p>Plataforma oficial destinada ao armazenamento e à consulta de registros biológicos, laudos técnicos, ocorrências de campo e processos de homologação do Reino do Manso.</p>
+      </div>
+      <div class="definition-status"><span>UNIDADE</span><strong>Secretaria Real de Pesquisa e Biodiversidade</strong><small>integridade do diretório: 63%</small></div>
+    </section>
+
     <section class="dashboard-grid" aria-label="Módulos disponíveis">
       <a class="module-card" href="especies.html"><span>CATÁLOGO BIO/01</span><h2>Índice biológico</h2><p>Espécies registradas, numeração regional e observações homologadas.</p><b>03 REGISTROS DISPONÍVEIS</b></a>
       <a class="module-card" href="ocorrencias.html"><span>ARQUIVO OC/02</span><h2>Ocorrências</h2><p>Transferências, coletas, incidentes laboratoriais e anexos técnicos.</p><b>01 PROCESSO RECUPERADO</b></a>
       <a class="module-card restricted-card" href="acesso.html"><span>CONTROLE SIG/03</span><h2>Acesso restrito</h2><p>Processos protegidos por credenciais departamentais.</p><b>CREDENCIAL NECESSÁRIA</b></a>
+    </section>
+
+    <section class="future-systems" aria-labelledby="future-title">
+      <div class="future-heading"><div><p class="section-code">SUBSISTEMAS NÃO SINCRONIZADOS</p><h2 id="future-title">Serviços da rede regional</h2></div><span>3 NÓS SEM RESPOSTA</span></div>
+      <div class="future-grid">
+        <a href="offline.html?modulo=cartografia"><span>MAP/04</span><strong>Cartografia regional</strong><small>SERVIDOR OFFLINE</small></a>
+        <a href="offline.html?modulo=habitats"><span>HAB/05</span><strong>Banco de habitats</strong><small>ÍNDICE CORROMPIDO</small></a>
+        <a href="offline.html?modulo=comunicacoes"><span>COM/06</span><strong>Comunicações de campo</strong><small>SEM SINAL</small></a>
+      </div>
     </section>
 
     <section class="notice-board">
@@ -45,6 +64,7 @@
       <p>O operador <strong>JABUTICABA</strong> permanece associado a esta sessão apesar do vencimento de sua credencial. A remoção automática será executada assim que o sistema voltar a lembrar como fazê-la.</p>
     </section>
   </main>
-  <footer><span>SIGILO · TERMINAL DE PESQUISA 0.5</span><span>USO INTERNO · REINO DO MANSO</span></footer>
+  <footer><span>SIGILO · TERMINAL DE PESQUISA 0.7</span><span>USO INTERNO · REINO DO MANSO</span></footer>
+  <script src="system-glitch.js"></script>
 </body>
 </html>
